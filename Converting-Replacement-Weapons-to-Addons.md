@@ -21,3 +21,6 @@ Then you need to edit every single .meta in the dlc.rpf. This part is what makes
 
 ## Editing .metas CONTINUED
 Like I said, it'll go faster once you know what you're dealing with. For example if you chose the carbine rifle as your base model for your conversion, you'll know that you have to replace almost every mention of the carbine rifle with the *consistent* name of your new model. You'll also have to change mentions of the weapon you installed as a template for your dlcpack, so any mentions of that will need to be replaced with the name of your new gun. I'm pretty sure the only thing I didn't change was what ammo type is picked up and the <audio/> entry in weapons.meta.
+
+## The last steps are ensuring your dlcpack is named correctly. Rename the folder to whatever you want it to be, and then enter dlc.rpf and edit content.xml and setup2.xml to match names.
+From there you just need to install to mods/update/update.rpf/common/data/dlcpacks.xml
