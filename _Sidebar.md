@@ -1,5 +1,5 @@
 # Documentation
 * [Home](Home)
-* [Installation Guide](Installation-Guide)
+* [Installing Premade Addon Weapons](Premade-Addon-Weapons)
 * [Usage Instructions](Usage-Instructions)
 * [FAQ](FAQ)
