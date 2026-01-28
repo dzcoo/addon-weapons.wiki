@@ -1,5 +1,5 @@
 # For weapon replacement mods found on gta5-mods.com This process is MUCH more time consuming.
-#REQUIREMENTS:
+# REQUIREMENTS:
 - OpenIV
 - This app - https://github.com/rubbertoe98/vWeaponsToolkit
 - A premade addon weapon
