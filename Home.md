@@ -1,4 +1,4 @@
 When it comes to tutorials for creating addon weapons, they are far and few between. I had only seen random forum posts and YouTube videos from ages ago that did not fully explain what I needed, making it incredibly difficult for me to understand. I'm sure some other people have encountered this.
 This tutorial will show you how to install a pre-made addon weapon, convert a replacement weapon model into an addon weapon, and additionally be able to add support to LSR/LSRP through configs.\
 My sample of an addon weapon I created, including configs, will be available in the release section.\
-This sample *DOES* count as a premade addon weapon, so you can use it as a template for making your own! However, it contains 2 weapons, with all of the .meta files merged. It may be a bit confusing if you're working on something like this for the first time.
+This sample *DOES* count as a premade addon weapon, so you can use it as a template for making your own! However, it contains 2 weapons (ARP and MAC-10), with all of the .meta files merged. It may be a bit confusing if you're working on something like this for the first time.
